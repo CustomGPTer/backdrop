@@ -1,22 +1,32 @@
-# Backdrop
+<p align="center"><img src="screens/backdrop-icon.svg" width="96" height="96" alt="Backdrop icon"></p>
+
+<h1 align="center">Backdrop</h1>
+
+<p align="center"><b>A private wallpaper changer.</b><br>A free Android app. No adverts, no tracking, no internet access.</p>
+
+<p align="center"><a href="https://torusapps.com/backdrop/"><b>Download Backdrop APK</b></a> &nbsp;·&nbsp; <a href="https://torusapps.com/apps/">All Torus apps</a> &nbsp;·&nbsp; <a href="https://torusapps.com/backdrop/privacy/">Privacy policy</a></p>
+
+<p align="center"><img src="screens/backdrop-1.webp" width="220" alt="Backdrop screen 1"> <img src="screens/backdrop-2.webp" width="220" alt="Backdrop screen 2"> <img src="screens/backdrop-3.webp" width="220" alt="Backdrop screen 3"></p>
+
+## About Backdrop
 
 Backdrop is a free wallpaper changer for Android with privacy controls. Choose 1 to 25 of your own photos per set, frame each one as you add it (crop, straighten, rotate, or fit a landscape photo over a blurred fill), and a new one fades in every time you unlock. It has Safe Mode, optional lock screen changes, a widget, quick settings tiles, an app lock and password-protected backups. It has no adverts, no accounts and no paid version, and it cannot go online.
 
-This repository holds the app's public website:
+## Download the Backdrop APK
 
-- [Home page](https://customgpter.github.io/backdrop/)
-- [Release notes](https://customgpter.github.io/backdrop/releases.html)
-- [More apps from the same developer](https://customgpter.github.io/backdrop/more-apps.html)
-- [Privacy policy](https://customgpter.github.io/backdrop/privacy.html)
-- [Terms of use](https://customgpter.github.io/backdrop/terms.html)
-- [Licences and credits](https://customgpter.github.io/backdrop/licences.html)
+- **Official download:** [torusapps.com/backdrop](https://torusapps.com/backdrop/), with the app's screens, release notes and privacy X-ray.
+- **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/backdrop/releases).
+- **Needs:** Android 8 or later. **Works on:** phones, tablets, foldables.
+- **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
 
-The latest version of the app is on the [Releases page](https://github.com/CustomGPTer/backdrop/releases/latest).
+## Privacy
 
-The site is plain HTML and CSS and is served by GitHub Pages from the `main` branch. It uses no cookies or tracking.
+| Adverts | Trackers | Internet access |
+| :---: | :---: | :---: |
+| None | None | No |
 
-## Contact
+Full details: [privacy policy](https://torusapps.com/backdrop/privacy/) and [terms of use](https://torusapps.com/backdrop/terms/).
 
-For a question about the app, a problem, or anything about your data, [open an issue](https://github.com/CustomGPTer/backdrop/issues). Issues are public, so please leave personal details out.
+---
 
-&copy; 2026 Jonathan Jackson
+Backdrop is developed by Jonathan Jackson and is one of the free Android apps at [Torus Apps](https://torusapps.com/), all with no adverts and no tracking. Questions: [hello@torusapps.com](mailto:hello@torusapps.com).
