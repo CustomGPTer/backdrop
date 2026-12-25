@@ -1,7 +1,8 @@
-Backdrop 1.1.2.
+Backdrop 1.1.3
 
-- A photo set to Home only can no longer end up on the lock screen. Each screen's photo is rechecked against its Home / Lock / Both choice every time it is shown, after a change of target, Previous, and Show it now.
-- Show it now puts a Lock-only photo on the lock screen, not the home screen.
-- If no photo is allowed on the lock screen, the plain neutral picture is used there rather than a home-screen photo.
+New
+- Now in eight languages: English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese.
+- Backdrop follows your phone's language, or pick one in Settings > Language.
+- Fixed: the home screen widget now loads. It was showing "Can't load widget".
 
-Installs over the earlier version and keeps everything.
+Nothing else has changed. Install over your current Backdrop to keep everything.
