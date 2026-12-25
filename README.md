@@ -18,6 +18,7 @@ Backdrop is a free wallpaper changer for Android with privacy controls. Choose 1
 - **From GitHub:** the APK is attached to each release on the [Releases page](https://github.com/CustomGPTer/backdrop/releases).
 - **Needs:** Android 8 or later. **Works on:** phones, tablets, foldables.
 - **Updates:** the free [Torus Apps](https://torusapps.com/torusapps/) app installs every Torus app and keeps them up to date.
+- **Eight languages:** English, French, Spanish, German, Portuguese (Brazil), Russian, Hindi and Simplified Chinese. It follows your phone, or pick one in Settings > Language.
 
 ## Privacy
 
